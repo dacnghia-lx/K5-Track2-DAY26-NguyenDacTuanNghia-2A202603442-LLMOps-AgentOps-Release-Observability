@@ -9,10 +9,19 @@
       "commit_message": "v1 baseline production",
       "created_at": "2026-12-12T19:19:42+00:00",
       "langfuse_version": null
+    },
+    {
+      "version": 2,
+      "digest": "sha256:3b27b9c457c58d3e",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "Quy định ba mức ưu tiên và điều kiện chuyển cấp",
+      "created_at": "2026-12-12T19:21:31+00:00",
+      "langfuse_version": null
     }
   ],
   "labels": {
-    "production": 1
+    "production": 2
   },
   "label_history": [
     {
@@ -21,6 +30,27 @@
       "to": 1,
       "at": "2026-12-12T19:19:42+00:00",
       "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T19:21:31+00:00",
+      "reason": "rel-0003964a25 promoted"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 1,
+      "at": "2026-12-12T19:23:09+00:00",
+      "reason": "rollback: Repeat baseline and candidate evaluation with authenticated tracing (LAB-26)"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T19:23:34+00:00",
+      "reason": "rel-0cb58028aa promoted"
     }
   ]
 }
