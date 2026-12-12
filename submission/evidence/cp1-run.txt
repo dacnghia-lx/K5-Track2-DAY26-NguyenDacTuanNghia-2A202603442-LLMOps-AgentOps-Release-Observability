@@ -1,1 +1,4 @@
-﻿Thiếu biến môi trường: LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY, GOOGLE_API_KEY -> điền vào D:\K5-Track2-DAY26-NguyenDacTuanNghia-2A202603442-LLMOps-AgentOps-Release-Observability\.env
+Thiếu biến môi trường: LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY, GOOGLE_API_KEY -> điền vào D:\K5-Track2-DAY26-NguyenDacTuanNghia-2A202603442-LLMOps-AgentOps-Release-Observability\.env
+
+2026-12-12 19:22 UTC: EU project authentication returned HTTP 401; US project authentication succeeded.
+2026-12-12 19:23 UTC: Examples 1–4 completed. Scored trace_id: e04e1471043db79d532aa6b0fe6b2f6d
